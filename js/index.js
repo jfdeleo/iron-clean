@@ -269,7 +269,6 @@ const NuestroEquipo = {
   `,
 };
 
-// TODO : HACER MAS GRANDE LOS ICONODSSSSSS
 const NuestrosClientes = {
   template: `<div class="container py-5">
         <div class="jumbotron">
@@ -277,8 +276,11 @@ const NuestrosClientes = {
                 <div class="col-md-6 offset-md-3">
                     <h1 style="text-align: center;">Nuestros Clientes</h1>
                     <div style="width: 10em !important;margin-left:auto;margin-right:auto;;height:5px;background:linear-gradient(90deg,rgb(240,192,64),rgb(24,95,165));border-radius:2px;margin-top:1.5rem;margin-bottom:1.5rem;"></div>
+                </div>
+              </div>
+               <div class="container">
                 <grilla-clientes
-                  :columnas="9"
+                  :columnas="5"
                   :logos="[
                       './img/clientes/img (1).jpeg',
                       './img/clientes/img (2).jpeg',
@@ -311,8 +313,7 @@ const NuestrosClientes = {
                       './img/clientes/img (29).jpeg',
             ]"
                 ></grilla-clientes>
-                </div>
-              </div>
+               </div>
         </div>
         </div>`,
 };
