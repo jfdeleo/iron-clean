@@ -56,14 +56,14 @@ const aboutSectionStyles = `
     min-width: 0;
   }
 
-  .about-section__feature-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 2rem;
-    height: 2rem;
-    color: #399e85;
-  }
+    .about-section__feature-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: clamp(3rem, 5vw, 3rem);
+      height: clamp(3rem, 5vw, 3rem);
+      color: #399e85;
+    }
 
   .about-section__feature-icon svg {
     display: block;
@@ -74,7 +74,7 @@ const aboutSectionStyles = `
   .about-section__feature-title {
     margin: 0;
     color: #172c46;
-    font-size: 0.95rem;
+    font-size: 1.45rem;
     font-weight: 700;
     line-height: 1.3;
     white-space: pre-line;
@@ -129,6 +129,10 @@ const aboutSectionStyles = `
 
     .about-section__feature-title {
       font-size: 0.82rem;
+    }
+    .about-section__feature-icon {
+      width: 2.25rem;
+      height: 2.25rem;
     }
   }
 `;
