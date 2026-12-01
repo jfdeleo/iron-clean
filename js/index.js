@@ -129,7 +129,7 @@ const Nosotros = {
               :caracteristicas="caracteristicas"
             />
 
-         ></cta-evento>
+         </cta-evento>
                      <testimonios-clientes
             style="
                 padding-top: 2%;
@@ -203,7 +203,7 @@ const NuestroEquipo = {
        titulo="Las personas detrás de un servicio de excelencia"
           descripcion="Un equipo comprometido, capacitado y con vocación de servicio que trabaja cada día para que tus espacios esten siempre impecables"
           botonTexto="Solicitar presupuesto"   
-     image-src="img/imagenes-banners/banner-en-construccion.svg"/>
+     image-src="img/imagenes-banners/nuestroEquipo.svg"/>
     <barra-estadisticas
       fondo="#01294b"
       :estadisticas="[

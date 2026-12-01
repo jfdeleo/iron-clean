@@ -268,13 +268,14 @@ export default {
             }
         }
     },
+
     template: `
     <section class="cta-evento" :style="{ background: fondo }">
       <div class="cta-evento-contenido">
         <div class="row align-items-center g-4">
           <div class="col-md-6">
             <h2 class="cta-evento-titulo">{{ titulo }}</h2>
-            <p class="cta-evento-texto">{{ texto }}</p>
+            <p class="cta-evento-texto" style="font-size: 1.5em !important">{{ texto }}</p>
             <div class="cta-evento-botones">
               <a
                 class="cta-evento-btn cta-evento-btn-claro"

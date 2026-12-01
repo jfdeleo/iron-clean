@@ -18,7 +18,7 @@ const estructuraStyles = `
 
   .org__title {
     margin: 0;
-    font-size: 26px;
+    font-size: 1.8em;
     line-height: 1.15;
     font-weight: 800;
     color: #0b2f57;
@@ -26,7 +26,7 @@ const estructuraStyles = `
 
   .org__subtitle {
     margin: 2px 0 18px;
-    font-size: 16px;
+    font-size: 1.2em;
     color: #1d3f63;
   }
 
@@ -69,7 +69,7 @@ const estructuraStyles = `
 
   .org__step-title {
     margin: 0 0 4px;
-    font-size: 15px;
+    font-size: 1.2em;
     line-height: 1.2;
     font-weight: 700;
     color: #0b2f57;
@@ -77,7 +77,7 @@ const estructuraStyles = `
 
   .org__step-desc {
     margin: 0;
-    font-size: 11.5px;
+    font-size: 1em;
     line-height: 1.35;
     color: #4a6179;
   }
@@ -115,7 +115,7 @@ const estructuraStyles = `
 
   .org__panel-title {
     margin: 0 0 12px;
-    font-size: 18px;
+ font-size: 1.4em;
     line-height: 1.25;
     font-weight: 700;
     color: #0b2f57;
@@ -123,7 +123,7 @@ const estructuraStyles = `
 
   .org__panel-text {
     margin: 0 0 18px;
-    font-size: 12.5px;
+    font-size: 1.2em;
     line-height: 1.55;
     color: #4a6179;
   }

@@ -227,7 +227,7 @@ export default {
     template: `
     <section class="testimonios-clientes">
       <h2 v-if="titulo" class="testimonios-clientes-titulo" style="padding-top: 0.2em;padding-bottom: 0.2em;">{{ titulo }}</h2>
-      <p v-if="subtitulo" class="testimonios-clientes-subtitulo" style="padding-bottom: 0.2em;">{{ subtitulo }}</p>
+      <p v-if="subtitulo" class="testimonios-clientes-subtitulo" style="font-size: 1.5em !important;,padding-bottom: 0.2em;">{{ subtitulo }}</p>
 
       <div v-if="testimonio" class="testimonios-clientes-carrusel">
         <button
@@ -258,9 +258,9 @@ export default {
                     aria-hidden="true"
                   >star</span>
                 </div>
-                <p class="testimonios-clientes-opinion">“{{ testimonio.opinion }}”</p>
-                <p class="testimonios-clientes-cargo">{{ testimonio.cargo }}</p>
-                <p class="testimonios-clientes-empresa">{{ testimonio.empresa }}</p>
+                <p class="testimonios-clientes-opinion" style="font-size: 1.5em !important">“{{ testimonio.opinion }}”</p>
+                <p class="testimonios-clientes-cargo" style="font-size: 1.5em !important">{{ testimonio.cargo }}</p>
+                <p class="testimonios-clientes-empresa" style="font-size: 1.5em !important">{{ testimonio.empresa }}</p>
               </div>
             </article>
           </transition>

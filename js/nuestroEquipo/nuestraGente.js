@@ -300,23 +300,24 @@ export default {
         </figure>
 
         <div class="nuestra-gente-contenido">
-          <h2 class="nuestra-gente-titulo">Nuestra gente</h2>
+          <h2 class="nuestra-gente-titulo" style="font-size: 2.5em !important">Nuestra gente</h2>
 
-          <h3 class="nuestra-gente-subtitulo">
+          <h3 class="nuestra-gente-subtitulo" style="font-size: 1.6em !important">
             Personas comprometidas con la excelencia
           </h3>
 
-          <p class="nuestra-gente-parrafo">
+          <p class="nuestra-gente-parrafo" style="font-size: 1.5em !important">
             Nuestro equipo está formado por supervisores, coordinadores y
             especialistas capacitados para mantener los más altos estándares
             de calidad operativa.
           </p>
 
           <ul class="nuestra-gente-lista">
-            <li v-for="(beneficio, i) in beneficios" :key="i">
+            <li v-for="(beneficio, i) in beneficios" :key="i" style="font-size: 1.45rem !important">
               <span
                 class="material-icons nuestra-gente-check"
                 aria-hidden="true"
+         
               >check_circle</span>
               {{ beneficio }}
             </li>
@@ -329,13 +330,13 @@ export default {
             aria-hidden="true"
           >format_quote</span>
 
-          <p class="nuestra-gente-frase">
+          <p class="nuestra-gente-frase" style="font-size: 1.6em" >
             “Un gran servicio comienza con grandes personas.”
           </p>
 
           <div class="nuestra-gente-linea-clara"></div>
 
-          <p class="nuestra-gente-cita-texto">
+          <p class="nuestra-gente-cita-texto" style="font-size: 1.3em !important">
             En Iron Clean SA creemos en el valor del trabajo en equipo y en el
             desarrollo de nuestra gente.
           </p>

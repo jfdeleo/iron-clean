@@ -223,8 +223,8 @@ export default {
               class="nuestros-valores-item"
             >
               <span :class="valor.clase + ' nuestros-valores-icono'" aria-hidden="true">{{ valor.icono }}</span>
-              <p class="nuestros-valores-nombre">{{ valor.nombre }}</p>
-              <p class="nuestros-valores-detalle">{{ valor.detalle }}</p>
+              <p class="nuestros-valores-nombre"  style=" font-size: 1.4em;">{{ valor.nombre }}</p>
+              <p class="nuestros-valores-detalle" style=" font-size: 1.2em;">{{ valor.detalle }}</p>
             </div>
           </div>
         </div>
@@ -235,7 +235,7 @@ export default {
 
         <blockquote class="nuestros-valores-cita">
           <span class="material-icons nuestros-valores-comillas" aria-hidden="true">format_quote</span>
-          <p class="nuestros-valores-frase">“Juntos creamos espacios mejores para un futuro más limpio.”</p>
+          <p class="nuestros-valores-frase" style=" font-size: 1.4em;">“Juntos creamos espacios mejores para un futuro más limpio.”</p>
           <div class="nuestros-valores-linea"></div>
         </blockquote>
 
