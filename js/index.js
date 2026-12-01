@@ -102,7 +102,7 @@ const Home = {
 
 const Nosotros = {
   template: `<div class="container py-5" style="padding-top: 1% !important;padding-bottom: 0 !important;">
-          <EventBanner image-src="img/imagenes-banners/banner-en-construccion.svg" 
+          <EventBanner image-src="img/imagenes-banners/sobrenosotros.svg" 
           titulo="Comprometidos con un entorno más limpio y seguro"
           descripcion="En Iron Clean SA  trabajamos para ofrecer soluciones de limpieza integral que aportan valor, seguridad y sostenibilidad a nuestro clientes"
           titulo="Comprometidos con un entorno más limpio y seguro"
@@ -242,7 +242,7 @@ const NuestroEquipo = {
           :pasos="[
             { imagen: './img/user.png',    titulo: 'Gerente general',  descripcion: 'Gustavo Testai' },
             { imagen: './img/user.png', titulo: 'Gerente RRHH',       descripcion: 'Liliana Morel' },
-            { imagen: './img/user.png', titulo: 'Asistente ejecutivo',     descripcion: 'Camila' },
+            { imagen: './img/user.png', titulo: 'Asistente ejecutivo',     descripcion: 'Camila Felipe' },
             { imagen: './img/user.png',    titulo: 'Supervisor',  descripcion: 'Valeria Sosa' }
           ]"
       ></estructura-organizacion>
