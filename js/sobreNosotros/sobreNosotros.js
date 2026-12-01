@@ -238,9 +238,9 @@ export default {
       <div class="about-section__content" >
         <p class="about-section__eyebrow" style="font-size: 1.2em!important;">{{ subtitulo }}</p>
 
-        <h2 class="about-section__title" style="font-size: 3.2em!important;">{{ titulo }}</h2>
+        <h2 class="about-section__title" style="2.5em !important;">{{ titulo }}</h2>
 
-        <p class="about-section__description" style="font-size: 1.7em!important;">{{ descripcion }}</p>
+        <p class="about-section__description" style="font-size: 1.5em !important">{{ descripcion }}</p>
 
         <div class="about-section__features">
           <div

@@ -125,7 +125,7 @@ const Nosotros = {
               image-alt="Edificio de Iron Clean"
               subtitulo="QUIÉNES SOMOS"
               titulo="Más que limpieza, generamos confianza"
-              descripcion="Somos una empresa especializada en servicios de limpieza integral, con años de experiencia en el mercado, brindando soluciones eficientes, seguras y sostenibles para sectores como el comercial"
+              descripcion="Somos una empresa especializada en servicios de limpieza integral, con años de experiencia en el mercado, brindando soluciones eficientes, seguras y sostenibles para sectores como el comercial y retail, consorcios y propiedad horizontal, corporativo y empresarial, audivisual y produccion, salud y sector sanitario."
               :caracteristicas="caracteristicas"
             />
 
@@ -344,44 +344,11 @@ const Eventos = {
                 'titulo': 'FIT América Latina',
                 'subtitulo': 'La Rural'
               },
-              {
-                'imagen': 'img/imagenes-eventos/Mafalda.png',
-                'imagenes': ['img/imagenes-eventos/img1.png', 'img/imagenes-eventos/img2.png'],
-                'titulo': 'FIT América Latina',
-                'subtitulo': 'La Rural'
-              },
-                            {
-                'imagen': 'img/imagenes-eventos/FIT.png',
-                'imagenes': ['img/imagenes-eventos/img1.png', 'img/imagenes-eventos/img2.png'],
-                'titulo': 'FIT América Latina',
-                'subtitulo': 'La Rural'
-              },              {
-                'imagen': 'img/imagenes-eventos/Mafalda.png',
-                'imagenes': ['img/imagenes-eventos/img1.png', 'img/imagenes-eventos/img2.png'],
-                'titulo': 'FIT América Latina',
-                'subtitulo': 'La Rural'
-              },
-              {
-                'imagen': 'img/imagenes-eventos/FIT.png',
-                'imagenes': ['img/imagenes-eventos/img1.png', 'img/imagenes-eventos/img2.png'],
-                'titulo': 'FIT América Latina',
-                'subtitulo': 'La Rural'
-              },
-              {
-                'imagen': 'img/imagenes-eventos/Mafalda.png',
-                'imagenes': ['img/imagenes-eventos/img1.png', 'img/imagenes-eventos/img2.png'],
-                'titulo': 'FIT América Latina',
-                'subtitulo': 'La Rural'
-              },
-              {
-                'imagen': 'img/imagenes-eventos/FIT.png',
-                'imagenes': ['img/imagenes-eventos/img1.png', 'img/imagenes-eventos/img2.png'],
-                'titulo': 'FIT América Latina',
-                'subtitulo': 'La Rural'
-              }                       
+                     
             ]"
       ></eventos-destacados>
       <EventTypes style="margin-top: 4%;"/>
+        <cta-evento style="border-radius: 1em;"></cta-evento>   
        <carrousel
         :fotos="[
           './img/clientes/img (1).jpeg',
@@ -417,7 +384,7 @@ const Eventos = {
         :visibles="6"
         :velocidad="60"
       ></carrousel>
-      <cta-evento style="border-radius: 1em;"></cta-evento>
+
     </div>
   `,
 };
@@ -619,8 +586,6 @@ const HogarMariaLuisa = {
 
      </div>
 
-        <p class="lead"> (Pagina en construccion)⚒️</p>
-        <p class="lead"> (Nuevo banner svg?)⚒️</p>
         </div>
     </div>
   `,

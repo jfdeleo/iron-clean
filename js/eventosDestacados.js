@@ -314,7 +314,7 @@ export default {
 
     template: `
     <section class="ed-wrapper">
-      <h2 class="ed-titulo">{{ titulo }}</h2>
+      <h2 class="ed-titulo" style="font-size: 1.2em;">{{ titulo }}</h2>
 
       <div class="ed-carrusel">
         <button
@@ -344,8 +344,8 @@ export default {
               @click="abrirModal(evento)"
               @keydown.enter="abrirModal(evento)"
             >
-            <p class="ed-item-titulo">{{ evento.titulo }}</p>
-            <p class="ed-item-subtitulo">{{ evento.subtitulo }}</p>
+            <p class="ed-item-titulo"  style="font-size: 1.2em;">{{ evento.titulo }}</p>
+            <p class="ed-item-subtitulo"  style="font-size: 1.2em;">{{ evento.subtitulo }}</p>
           </article>
         </div>
 
