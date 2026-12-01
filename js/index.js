@@ -105,7 +105,6 @@ const Nosotros = {
           <EventBanner image-src="img/imagenes-banners/banner-en-construccion.svg" 
           titulo="Comprometidos con un entorno más limpio y seguro"
           descripcion="En Iron Clean SA  trabajamos para ofrecer soluciones de limpieza integral que aportan valor, seguridad y sostenibilidad a nuestro clientes"
-          
           titulo="Comprometidos con un entorno más limpio y seguro"
  />
             <div style="color:white;background:rgb(13,27,42);margin-bottom:1em;font-family:'Lato',sans-serif;">
@@ -201,8 +200,8 @@ const NuestroEquipo = {
     <div class="container py-5"  style="padding-top: 1% !important;padding-bottom: 0 !important;">
     <div style="background: #0a2a4f;">
     <EventBanner
-       titulo="Más que un equipo, una operacion coordinada"
-          descripcion="Profesionales comprometidos que garantizan entornos más limpios, seguros y productivos para tu organización"
+       titulo="Las personas detrás de un servicio de excelencia"
+          descripcion="Un equipo comprometido, capacitado y con vocación de servicio que trabaja cada día para que tus espacios esten siempre impecables"
           botonTexto="Solicitar presupuesto"   
      image-src="img/imagenes-banners/banner-en-construccion.svg"/>
     <barra-estadisticas
@@ -218,7 +217,7 @@ const NuestroEquipo = {
           icono: 'apartment',
           numero: '+30',
           titulo: 'Servicios mensuales',
-          detalle: 'En oficinas, industrias\\ny grandes superficies'
+          detalle: 'En oficinas, consorcios,\\nclinicas y estudios de TV '
         },
         {
           icono: 'star_border',
@@ -241,10 +240,10 @@ const NuestroEquipo = {
     ></nuestra-gente>
       <estructura-organizacion
           :pasos="[
-            { imagen: './img/user.png',    titulo: 'Gerencia General',  descripcion: 'Dirección y estrategia' },
-            { imagen: './img/user.png', titulo: 'Operaciones',       descripcion: 'Planificación y control' },
-            { imagen: './img/user.png', titulo: 'Supervisores',     descripcion: 'Coordinación en campo' },
-            { imagen: './img/user.png',    titulo: 'Equipos Técnicos',  descripcion: 'Ejecución en sitio' }
+            { imagen: './img/user.png',    titulo: 'Gerente general',  descripcion: 'Gustavo Testai' },
+            { imagen: './img/user.png', titulo: 'Gerente RRHH',       descripcion: 'Liliana Morel' },
+            { imagen: './img/user.png', titulo: 'Asistente ejecutivo',     descripcion: 'Camila' },
+            { imagen: './img/user.png',    titulo: 'Supervisor',  descripcion: 'Valeria Sosa' }
           ]"
       ></estructura-organizacion>
     <nuestros-valores

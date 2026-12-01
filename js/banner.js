@@ -171,9 +171,10 @@ export default {
             type: String,
             default: 'Soluciones integrales de limpieza para eventos corporativos, culturales y producciones especiales.'
         },
+        // Texto del botón. Si no se pasa (vacío), el botón no se muestra.
         botonTexto: {
             type: String,
-            default: 'Solicitar presupuesto'
+            default: ''
         },
         // Mensaje que se envía por WhatsApp al hacer click en el botón
         mensajeWhatsapp: {
@@ -345,6 +346,7 @@ export default {
         </p>
 
         <a
+          v-if="botonTexto"
           class="event-banner__button"
           :href="linkFinal"
         >
