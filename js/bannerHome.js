@@ -179,8 +179,7 @@ export default {
         <div class="ic-banner__divider"></div>
         <p class="ic-banner__body">
             Pone a su disposicion a profesionales altamente capacitados y confiables
-            para el aseo y la limpieza de <strong style="font-weight: 900;color: white;">oficinas, consorcios, empresas,
-            estudios de television y eventos</strong>.
+            para el aseo y la limpieza de <strong style="font-weight: 900;color: white;">oficinas, consorcios, empresas, laboratorios,eventos, cine y television</strong>.
             Nuestro objetivo es brindar un entorno de trabajo limpio, seguro y saludable
             para ayudar a fomentar la comodidad y productividad.
 

@@ -210,7 +210,7 @@ export default {
             <li>
               <a href="tel:01151956458" :style="{ color }">
                 <span class="ic-footer__contact-icon">📞</span>
-                011 5195-6458
+                011 6469-2357
               </a>
             </li>
           </ul>

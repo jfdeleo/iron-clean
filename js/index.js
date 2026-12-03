@@ -110,7 +110,7 @@ const Nosotros = {
             <div style="color:white;background:rgb(13,27,42);margin-bottom:1em;font-family:'Lato',sans-serif;">
         <div class="container" style="padding:2em;">
          
-          <p style="font-size: 1.7rem;margin-top: 3%;">Somos una empresa familiar especializada en servicios de limpieza integral, con más de cinco años de experiencia acompañando a empresas, instituciones, consorcios, espacios comerciales, eventos y organizaciones de distintos sectores. Desde nuestros inicios hemos construido una filosofía de trabajo basada en la responsabilidad, la dedicación y la cercanía con cada cliente, entendiendo que cada servicio representa una oportunidad para demostrar nuestro compromiso con la calidad y la confianza que depositan en nosotros.</p>
+          <p style="font-size: 1.7rem;margin-top: 3%;">Somos una empresa especializada en servicios de limpieza integral, con más de siete años de experiencia acompañando a empresas, instituciones, consorcios, espacios comerciales, eventos y organizaciones de distintos sectores. Desde nuestros inicios hemos construido una filosofía de trabajo basada en el compromiso, responsabilidad, dedicación y la cercanía con cada cliente, entendiendo que cada servicio representa una oportunidad para demostrar nuestro compromiso con la calidad y la confianza que depositan en nosotros.</p>
             </div>
           </div>
           
@@ -669,10 +669,9 @@ const app = createApp({
       ],
       historia: [
             { anio: 2010, descripcion: 'Inicio de operaciones' },
-            { anio: 2014, descripcion: 'Expansión de servicios' },
-            { anio: 2018, descripcion: 'Nuevos mercados y alianzas' },
-            { anio: 2021, descripcion: 'Certificaciones de calidad' },
-            { anio: 2024, descripcion: 'Seguimos creciendo' },
+            { anio: 2021, descripcion: 'Expansión de servicios' },
+            { anio: 2022, descripcion: 'Nuevos mercados y alianzas: Iron Clean Paraguay' },
+            { anio: 2027, descripcion: 'Seguimos creciendo' },
       ],
         caracteristicas: [
             { titulo: 'Compromiso ambiental', icono: 'leaf' },

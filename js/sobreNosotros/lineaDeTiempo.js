@@ -151,9 +151,10 @@ export default {
             type: Array,
             default: () => [
                 { anio: 2019, descripcion: 'Inicio de operaciones' },
-                { anio: 2022, descripcion: 'Expansión de servicios' },
-                { anio: 2023, descripcion: 'Nuevos mercados' },
-                { anio: 2026, descripcion: 'Seguimos creciendo' },
+                { anio: 2021, descripcion: 'Expansión de servicios' },
+                { anio: 2022, descripcion: 'Nuevos mercados: Iron Clean Paraguay' },
+                { anio: 2027, descripcion: 'Seguimos creciendo' },
+
 
             ],
         },
