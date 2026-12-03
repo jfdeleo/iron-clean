@@ -156,23 +156,12 @@ export default {
             <span class="ficha__label">Gerente</span>
             <span class="ficha__valor">Gustavo Testai</span>
             <span class="ficha__valor">
-              <a href="tel:1164692357">116 469-2357</a> /
-              <a href="tel:51956458">5195-6458</a>
+              <a href="tel:1164692357">116 469-2357</a> 
             </span>
           </div>
 
-          <hr class="ficha__sep" />
 
-          <div class="ficha__bloque">
-            <span class="ficha__label">Gerente RRHH</span>
-            <span class="ficha__valor">Liliana Morel</span>
-            <span class="ficha__valor">
-              <a href="tel:1160371192">116 037-1192</a> /
-              <a href="tel:51956458">5195-6458</a>
-            </span>
-          </div>
 
-          <hr class="ficha__sep" />
 
           <div class="ficha__bloque">
             <span class="ficha__label">Horario de oficina</span>
@@ -184,7 +173,7 @@ export default {
 
           <div class="ficha__bloque">
             <span class="ficha__label">Teléfono</span>
-            <span class="ficha__valor"><a href="tel:01151956458">(011) 5195-6458</a></span>
+            <span class="ficha__valor"><a href="tel:01151956458">(011) 6037-1192</a></span>
           </div>
 
           <div class="ficha__bloque">

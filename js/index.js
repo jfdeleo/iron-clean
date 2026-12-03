@@ -209,13 +209,13 @@ const NuestroEquipo = {
       :estadisticas="[
         {
           icono: 'groups',
-          numero: '+5',
+          numero: '+7',
           titulo: 'Años de experiencia',
           detalle: 'Acompañando a empresas\\nde todo el país'
         },
         {
           icono: 'apartment',
-          numero: '+30',
+          numero: '+40',
           titulo: 'Servicios mensuales',
           detalle: 'En oficinas, consorcios,\\nclinicas y estudios de TV '
         },
@@ -241,7 +241,7 @@ const NuestroEquipo = {
       <estructura-organizacion
           :pasos="[
             { imagen: './img/user.png',    titulo: 'Gerente general',  descripcion: 'Gustavo Testai' },
-            { imagen: './img/user.png', titulo: 'Gerente RRHH',       descripcion: 'Liliana Morel' },
+            { imagen: './img/user.png', titulo: 'Gerente de finanzas',       descripcion: 'Liliana Morel' },
             { imagen: './img/user.png', titulo: 'Asistente ejecutivo',     descripcion: 'Camila Felipe' },
             { imagen: './img/user.png',    titulo: 'Supervisor',  descripcion: 'Valeria Sosa' }
           ]"
