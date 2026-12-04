@@ -243,7 +243,6 @@ const Eventos = {
               {
                 'imagen': 'img/imagenes-eventos/mafalda/img (7).png',
                 'imagenes': [
-                      'img/imagenes-eventos/mafalda/img (7).png',
                       'img/imagenes-eventos/mafalda/img (1).png',
                       'img/imagenes-eventos/mafalda/img (2).png',
                       'img/imagenes-eventos/mafalda/img (3).png',
@@ -275,9 +274,26 @@ const Eventos = {
                 'titulo': 'Lollapalooza',
                 'subtitulo': 'Hipodromo de San Isidro'
               },
+            {
+             'imagen': 'img/imagenes-eventos/fiestas-juninas-brasil/img (8).png',
+               'imagenes': ['img/imagenes-eventos/fiestas-juninas-brasil/img (9).png'],
+             
+                 'titulo': 'Fiestas Juninas de Brasil',
+                'subtitulo': 'Obelisco'
+              },
                 {
+                  'imagen': 'img/imagenes-eventos/urbana/img (17).png',
+                  'imagenes': [
+                    'img/imagenes-eventos/urbana/img (16).png',
+                    'img/imagenes-eventos/urbana/img (15).png',
+                    'img/imagenes-eventos/urbana/img (14).png'
+                  ],
+                  'titulo': 'IEB+ Argentina Open 2026',
+                  'subtitulo': 'Buenos Aires Lawn Tennis Club'
+                },
+            {
                 'imagen': 'img/imagenes-eventos/buenos-aires-design/img (24).png',
-                'imagenes': ['img/imagenes-eventos/buenos-aires-design/img (24).png'],
+                'imagenes': [],
                 'titulo': 'Buenos Aires Design',
                 'subtitulo': 'Parque de las naciones unidas, recoleta'
               },
@@ -294,7 +310,32 @@ const Eventos = {
                  'titulo': 'Noche del diseño',
                 'subtitulo': 'Casa Oneto Gaona'
               },
-                    
+               {
+            'imagen': 'img/imagenes-eventos/fabian-zitta/img (22).png',
+                'imagenes': [],
+                 'titulo': 'Desfile Fabian Zitta',
+                'subtitulo': 'Plaza Mitre'
+              },
+             {
+            'imagen': 'img/imagenes-eventos/museo-lucy-mattos/img (23).png',
+                'imagenes': [],
+                 'titulo': 'Subasta Hogas Maria Luisa',
+                'subtitulo': 'Museo Lucy Mattos'
+              },
+               {
+            'imagen': 'img/imagenes-eventos/museo-macba/img (18).png',
+                'imagenes': ['img/imagenes-eventos/museo-macba/img (19).png'],
+                 'titulo': 'Desfile Visual',
+                'subtitulo': 'Museo MACBA'
+              },
+             {
+            'imagen': 'img/imagenes-eventos/vuelta-y-media/img (10).png',
+                'imagenes': ['img/imagenes-eventos/vuelta-y-media/img (11).png'],
+                 'titulo': 'Urbana Play,Vuelta y Media',
+                'subtitulo': 'Teatro Nacional'
+              },
+
+
                      
             ]"
       ></eventos-destacados>
