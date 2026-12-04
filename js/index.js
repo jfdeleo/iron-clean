@@ -331,7 +331,7 @@ const Eventos = {
              {
             'imagen': 'img/imagenes-eventos/museo-lucy-mattos/img (23).png',
                 'imagenes': [],
-                 'titulo': 'Subasta Hogas Maria Luisa',
+                 'titulo': 'Subasta Hogar Maria Luisa',
                 'subtitulo': 'Museo Lucy Mattos'
               },
             ]"
