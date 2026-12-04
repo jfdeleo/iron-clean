@@ -307,7 +307,7 @@ const Eventos = {
                 'imagen': 'img/imagenes-eventos/buenos-aires-design/img (24).png',
                 'imagenes': [],
                 'titulo': 'Buenos Aires Design',
-                'subtitulo': 'Parque de las naciones unidas, recoleta'
+                'subtitulo': 'Parque de las naciones unidas, Recoleta'
               },
             {
                 'imagen': 'img/imagenes-eventos/casa-oneto-gaona/img (25).png',
