@@ -241,17 +241,60 @@ const Eventos = {
           titulo="Eventos destacados"
           :eventos="[
               {
-                'imagen': 'img/imagenes-eventos/Mafalda.png',
-                'imagenes': ['img/imagenes-eventos/img1.png', 'img/imagenes-eventos/img2.png'],
+                'imagen': 'img/imagenes-eventos/mafalda/img (7).png',
+                'imagenes': [
+                      'img/imagenes-eventos/mafalda/img (7).png',
+                      'img/imagenes-eventos/mafalda/img (1).png',
+                      'img/imagenes-eventos/mafalda/img (2).png',
+                      'img/imagenes-eventos/mafalda/img (3).png',
+                      'img/imagenes-eventos/mafalda/img (4).png',
+                      'img/imagenes-eventos/mafalda/img (5).png',
+                      'img/imagenes-eventos/mafalda/img (6).png',
+                      'img/imagenes-eventos/mafalda/img (33).png'
+                    ],
                 'titulo': 'Mafalda Inmersiva',
                 'subtitulo': 'Centro Cultural Recoleta'
               },
               {
-                'imagen': 'img/imagenes-eventos/FIT.png',
-                'imagenes': ['img/imagenes-eventos/img1.png', 'img/imagenes-eventos/img2.png'],
+                'imagen': 'img/imagenes-eventos/fit/img (28).png',
+                'imagenes': ['img/imagenes-eventos/fit/img (27).png'],
                 'titulo': 'FIT América Latina',
                 'subtitulo': 'La Rural'
               },
+                            {
+                'imagen': 'img/imagenes-eventos/BALUX/img (31).png',
+                'imagenes': ['img/imagenes-eventos/BALUX/img (32).png',
+                   'img/imagenes-eventos/BALUX/img (30).png', 
+                   'img/imagenes-eventos/BALUX/img (29).png'],
+                'titulo': 'Desfile Guillermo Azar',
+                'subtitulo': 'Balux'
+              },
+                 {
+                'imagen': 'img/imagenes-eventos/lolla/img (20).png',
+                'imagenes': ['img/imagenes-eventos/lolla/img (21).png'],
+                'titulo': 'Lollapalooza',
+                'subtitulo': 'Hipodromo de San Isidro'
+              },
+                {
+                'imagen': 'img/imagenes-eventos/buenos-aires-design/img (24).png',
+                'imagenes': ['img/imagenes-eventos/buenos-aires-design/img (24).png'],
+                'titulo': 'Buenos Aires Design',
+                'subtitulo': 'Parque de las naciones unidas, recoleta'
+              },
+            {
+                'imagen': 'img/imagenes-eventos/casa-oneto-gaona/img (25).png',
+                'imagenes': [],
+               'titulo': 'Presentacion Inmobiliaria',
+         
+                'subtitulo': 'Casa Oneto Gaona'
+              },
+             {
+                'imagen': 'img/imagenes-eventos/casa-oneto-gaona/img (26).png',
+                'imagenes': [],
+                 'titulo': 'Noche del diseño',
+                'subtitulo': 'Casa Oneto Gaona'
+              },
+                    
                      
             ]"
       ></eventos-destacados>
