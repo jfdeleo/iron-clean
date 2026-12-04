@@ -29,8 +29,6 @@ import testimoniosClientes from './nuestroEquipo/testimoniosClientes.js';
 
 
 
-
-
 // ── Páginas ───────────────────────────────────────────────────────────────────
 
 const Home = {
@@ -62,37 +60,7 @@ const Home = {
       <contact-form-con-texto style="margin:1em;" destinatario="franco15deleo@gmail.com" bgimg="./img/img.png"></contact-form-con-texto>
 
        <carrousel
-        :fotos="[
-          './img/clientes/img (19).jpeg',
-          './img/clientes/img (20).jpeg',
-        './img/clientes/img (13).jpeg',
-           './img/clientes/img (23).jpeg',
-           './img/clientes/img (17).jpeg',
-         './img/clientes/img (26).jpeg',
-       './img/clientes/img (25).jpeg',
-       './img/clientes/img (24).jpeg',
-       './img/clientes/img (6).jpeg',
-         './img/clientes/img (16).jpeg',
-         './img/clientes/img (18).jpeg',
-           './img/clientes/img (9).jpeg',
-        './img/clientes/img (1).jpeg',
-      './img/clientes/img (22).jpeg',
-             './img/clientes/img (11).jpeg',
-                './img/clientes/img (10).jpeg',
-            './img/clientes/img (8).jpeg',
-           './img/clientes/img (12).jpeg',
-               './img/clientes/img (28).jpeg',
-          './img/clientes/img (27).jpeg',
-           './img/clientes/img (5).jpeg',
-           './img/clientes/img (4).jpeg',
-           './img/clientes/img (29).jpeg',
-         './img/clientes/img (3).jpeg',
-          './img/clientes/img (21).jpeg',
-          './img/clientes/img (15).jpeg',
-          './img/clientes/img (2).jpeg',
-          './img/clientes/img (14).jpeg',
-            './img/clientes/img (7).jpeg',
-]"
+        :fotos="$root.fotosClientes"
         :visibles="6"
         :velocidad="60"
       ></carrousel>
@@ -156,37 +124,7 @@ const Nosotros = {
               :beneficios="[]"
              style="border-radius: 1em;"></cta-evento>
                   <carrousel
-            :fotos="[
-          './img/clientes/img (19).jpeg',
-          './img/clientes/img (20).jpeg',
-        './img/clientes/img (13).jpeg',
-           './img/clientes/img (23).jpeg',
-           './img/clientes/img (17).jpeg',
-         './img/clientes/img (26).jpeg',
-       './img/clientes/img (25).jpeg',
-       './img/clientes/img (24).jpeg',
-       './img/clientes/img (6).jpeg',
-         './img/clientes/img (16).jpeg',
-         './img/clientes/img (18).jpeg',
-           './img/clientes/img (9).jpeg',
-        './img/clientes/img (1).jpeg',
-      './img/clientes/img (22).jpeg',
-             './img/clientes/img (11).jpeg',
-                './img/clientes/img (10).jpeg',
-            './img/clientes/img (8).jpeg',
-           './img/clientes/img (12).jpeg',
-               './img/clientes/img (28).jpeg',
-          './img/clientes/img (27).jpeg',
-           './img/clientes/img (5).jpeg',
-           './img/clientes/img (4).jpeg',
-           './img/clientes/img (29).jpeg',
-         './img/clientes/img (3).jpeg',
-          './img/clientes/img (21).jpeg',
-          './img/clientes/img (15).jpeg',
-          './img/clientes/img (2).jpeg',
-          './img/clientes/img (14).jpeg',
-            './img/clientes/img (7).jpeg',
-    ]"
+            :fotos="$root.fotosClientes"
             :visibles="6"
             :velocidad="60"            
           ></carrousel>
@@ -280,37 +218,7 @@ const NuestrosClientes = {
                <div class="container">
                 <grilla-clientes
                   :columnas="5"
-                  :logos="[
-          './img/clientes/img (19).jpeg',
-          './img/clientes/img (20).jpeg',
-        './img/clientes/img (13).jpeg',
-           './img/clientes/img (23).jpeg',
-           './img/clientes/img (17).jpeg',
-         './img/clientes/img (26).jpeg',
-       './img/clientes/img (25).jpeg',
-       './img/clientes/img (24).jpeg',
-       './img/clientes/img (6).jpeg',
-         './img/clientes/img (16).jpeg',
-         './img/clientes/img (18).jpeg',
-           './img/clientes/img (9).jpeg',
-        './img/clientes/img (1).jpeg',
-      './img/clientes/img (22).jpeg',
-             './img/clientes/img (11).jpeg',
-                './img/clientes/img (10).jpeg',
-            './img/clientes/img (8).jpeg',
-           './img/clientes/img (12).jpeg',
-               './img/clientes/img (28).jpeg',
-          './img/clientes/img (27).jpeg',
-           './img/clientes/img (5).jpeg',
-           './img/clientes/img (4).jpeg',
-           './img/clientes/img (29).jpeg',
-         './img/clientes/img (3).jpeg',
-          './img/clientes/img (21).jpeg',
-          './img/clientes/img (15).jpeg',
-          './img/clientes/img (2).jpeg',
-          './img/clientes/img (14).jpeg',
-            './img/clientes/img (7).jpeg',
-            ]"
+                  :logos="$root.fotosClientes"
                 ></grilla-clientes>
                </div>
         </div>
@@ -350,37 +258,7 @@ const Eventos = {
       <EventTypes style="margin-top: 4%;"/>
         <cta-evento style="border-radius: 1em;"></cta-evento>   
        <carrousel
-        :fotos="[
-          './img/clientes/img (19).jpeg',
-          './img/clientes/img (20).jpeg',
-        './img/clientes/img (13).jpeg',
-           './img/clientes/img (23).jpeg',
-           './img/clientes/img (17).jpeg',
-         './img/clientes/img (26).jpeg',
-       './img/clientes/img (25).jpeg',
-       './img/clientes/img (24).jpeg',
-       './img/clientes/img (6).jpeg',
-         './img/clientes/img (16).jpeg',
-         './img/clientes/img (18).jpeg',
-           './img/clientes/img (9).jpeg',
-        './img/clientes/img (1).jpeg',
-      './img/clientes/img (22).jpeg',
-             './img/clientes/img (11).jpeg',
-                './img/clientes/img (10).jpeg',
-            './img/clientes/img (8).jpeg',
-           './img/clientes/img (12).jpeg',
-               './img/clientes/img (28).jpeg',
-          './img/clientes/img (27).jpeg',
-           './img/clientes/img (5).jpeg',
-           './img/clientes/img (4).jpeg',
-           './img/clientes/img (29).jpeg',
-         './img/clientes/img (3).jpeg',
-          './img/clientes/img (21).jpeg',
-          './img/clientes/img (15).jpeg',
-          './img/clientes/img (2).jpeg',
-          './img/clientes/img (14).jpeg',
-            './img/clientes/img (7).jpeg',
-]"
+        :fotos="$root.fotosClientes"
         :visibles="6"
         :velocidad="60"
       ></carrousel>
@@ -677,7 +555,50 @@ const app = createApp({
             { titulo: 'Compromiso ambiental', icono: 'leaf' },
             { titulo: 'Equipo especializado', icono: 'team' },
             { titulo: 'Seguridad en cada proyecto', icono: 'shield' },
-        ]
+        ],
+       fotosClientes: [
+        './img/clientes/img (19).jpeg',
+        './img/clientes/img (20).jpeg',
+        './img/clientes/img (13).jpeg',
+        './img/clientes/img (23).jpeg',
+        './img/clientes/img (17).jpeg',
+        './img/clientes/img (26).jpeg',
+        './img/clientes/img (25).jpeg',
+        './img/clientes/img (24).jpeg',
+        './img/clientes/img (6).jpeg',
+        './img/clientes/img (16).jpeg',
+        '/img/clientes/gh-uruguay.png',
+        './img/clientes/gh-dorada.png',
+        './img/clientes/img (9).jpeg',
+        './img/clientes/img (1).jpeg',
+        './img/clientes/P0.png',
+        './img/clientes/img (22).jpeg',
+        './img/clientes/img (11).jpeg',
+        './img/clientes/img (10).jpeg',
+        './img/clientes/img (8).jpeg',
+        './img/clientes/img (12).jpeg',
+        './img/clientes/ITALIA.png',
+        './img/clientes/img (28).jpeg',
+        './img/clientes/img (27).jpeg',
+        './img/clientes/estructuras.png',
+        './img/clientes/divara.png',
+        './img/clientes/CFL.png',
+        './img/clientes/BOSCATO.png',
+        './img/clientes/RTP.png',
+        './img/clientes/LOMB. INMB.png',
+        './img/clientes/LOMBARDI ASOCIADOS.png',
+        './img/clientes/faag.png',
+        './img/clientes/img (7).jpeg',
+        './img/clientes/metalurgica.png',
+        './img/clientes/img (29).jpeg',
+        './img/clientes/img (21).jpeg',
+        './img/clientes/img (15).jpeg',
+        './img/clientes/img (2).jpeg',
+        './img/clientes/img (14).jpeg',
+        './img/clientes/img (4).jpeg',
+        './img/clientes/img (5).jpeg',
+        './img/clientes/img (3).jpeg',
+         ]
     };
   },
 });

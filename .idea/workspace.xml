@@ -5,18 +5,34 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9384e3b3-4d80-43ab-a8fa-5a601b8af634" name="Changes" comment="WIP">
-      <change afterPath="$PROJECT_DIR$/img/nuestroEquipo/the-floor-diego.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/clientes/4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/clientes/BOSCATO.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/clientes/CFL.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/clientes/ITALIA.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/clientes/LOMB. INMB.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/clientes/LOMBARDI ASOCIADOS.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/clientes/P0.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/clientes/RTP.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/clientes/divara.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/clientes/estructuras.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/clientes/faag.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/clientes/gh uruguay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/clientes/gh-dorada.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/clientes/gh-uruguay.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/clientes/metalurgica.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/clientes/img (11).jpeg" beforeDir="false" afterPath="$PROJECT_DIR$/img/clientes/img (11).jpeg" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/js/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/index.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/js/nuestroEquipo/nuestraGente.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/nuestroEquipo/nuestraGente.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/js/sobreNosotros.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/sobreNosotros.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/js/sobreNosotros/lineaDeTiempo.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/sobreNosotros/lineaDeTiempo.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/js/sobreNosotros/sobreNosotros.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/sobreNosotros/sobreNosotros.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/Users/Franco/IdeaProjects/iron-clean" value="3MqrERpP99eTdNlcFbMRAF5FB0V" />
+    </persistenceIdMap>
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -50,43 +66,47 @@
   &quot;associatedIndex&quot;: 3
 }</component>
   <component name="ProjectId" id="3CdfffAMF1YjI5r3jRVDfBVTRfB" />
+  <component name="ProjectSessionTemplates">
+    <option name="version" value="1" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Franco/IdeaProjects/iron-clean/img/nuestroEquipo&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/Franco/IdeaProjects/iron-clean/img/clientes",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "SDKs",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "vue.rearranger.settings.migration": "true"
   },
-  &quot;keyToStringList&quot;: {
-    &quot;com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File&quot;: [
-      &quot;PLAIN_TEXT&quot;
+  "keyToStringList": {
+    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
+      "PLAIN_TEXT"
     ]
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Franco\IdeaProjects\iron-clean\img\clientes" />
+      <recent name="C:\Users\Franco\IdeaProjects\iron-clean\img\imagenes-banners" />
       <recent name="C:\Users\Franco\IdeaProjects\iron-clean\img\nuestroEquipo" />
       <recent name="C:\Users\Franco\IdeaProjects\iron-clean\js\sobreNosotros" />
       <recent name="C:\Users\Franco\IdeaProjects\iron-clean\js\eventos" />
-      <recent name="C:\Users\Franco\IdeaProjects\iron-clean\img\imagenes-banners" />
-      <recent name="C:\Users\Franco\IdeaProjects\iron-clean\img\clientes" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\Franco\IdeaProjects\iron-clean\img\imagenes-banners" />
@@ -140,87 +160,10 @@
       <workItem from="1794157943855" duration="9088000" />
       <workItem from="1794170988157" duration="124000" />
       <workItem from="1794171377830" duration="743000" />
-      <workItem from="1795740163349" duration="8008000" />
-    </task>
-    <task id="LOCAL-00001" summary="Initial commit">
-      <option name="closed" value="true" />
-      <created>1776720929094</created>
-      <option name="number" value="00001" />
-      <option name="presentableId" value="LOCAL-00001" />
-      <option name="project" value="LOCAL" />
-      <updated>1776720929094</updated>
-    </task>
-    <task id="LOCAL-00002" summary="Initial commit">
-      <option name="closed" value="true" />
-      <created>1776724609222</created>
-      <option name="number" value="00002" />
-      <option name="presentableId" value="LOCAL-00002" />
-      <option name="project" value="LOCAL" />
-      <updated>1776724609222</updated>
-    </task>
-    <task id="LOCAL-00003" summary="Componente navbar y formulario">
-      <option name="closed" value="true" />
-      <created>1779407032426</created>
-      <option name="number" value="00003" />
-      <option name="presentableId" value="LOCAL-00003" />
-      <option name="project" value="LOCAL" />
-      <updated>1779407032426</updated>
-    </task>
-    <task id="LOCAL-00004" summary="Componente cards y banner.js">
-      <option name="closed" value="true" />
-      <created>1779415030283</created>
-      <option name="number" value="00004" />
-      <option name="presentableId" value="LOCAL-00004" />
-      <option name="project" value="LOCAL" />
-      <updated>1779415030283</updated>
-    </task>
-    <task id="LOCAL-00005" summary="Ajustes de estilado">
-      <option name="closed" value="true" />
-      <created>1780528621610</created>
-      <option name="number" value="00005" />
-      <option name="presentableId" value="LOCAL-00005" />
-      <option name="project" value="LOCAL" />
-      <updated>1780528621610</updated>
-    </task>
-    <task id="LOCAL-00006" summary="OJO: Añado vue-router">
-      <option name="closed" value="true" />
-      <created>1780529224380</created>
-      <option name="number" value="00006" />
-      <option name="presentableId" value="LOCAL-00006" />
-      <option name="project" value="LOCAL" />
-      <updated>1780529224380</updated>
-    </task>
-    <task id="LOCAL-00007" summary="WIP">
-      <option name="closed" value="true" />
-      <created>1780531260398</created>
-      <option name="number" value="00007" />
-      <option name="presentableId" value="LOCAL-00007" />
-      <option name="project" value="LOCAL" />
-      <updated>1780531260398</updated>
-    </task>
-    <task id="LOCAL-00008" summary="WIP">
-      <option name="closed" value="true" />
-      <created>1780531501645</created>
-      <option name="number" value="00008" />
-      <option name="presentableId" value="LOCAL-00008" />
-      <option name="project" value="LOCAL" />
-      <updated>1780531501645</updated>
-    </task>
-    <task id="LOCAL-00009" summary="WIP">
-      <option name="closed" value="true" />
-      <created>1780531963140</created>
-      <option name="number" value="00009" />
-      <option name="presentableId" value="LOCAL-00009" />
-      <option name="project" value="LOCAL" />
-      <updated>1780531963140</updated>
-    </task>
-    <task id="LOCAL-00010" summary="WIP">
-      <option name="closed" value="true" />
-      <created>1780532107172</created>
-      <option name="number" value="00010" />
-      <option name="presentableId" value="LOCAL-00010" />
-      <option name="project" value="LOCAL" />
-      <updated>1780532107172</updated>
+      <workItem from="1795740163349" duration="10738000" />
+      <workItem from="1796077895100" duration="9641000" />
+      <workItem from="1796137985313" duration="1495000" />
+      <workItem from="1796331396243" duration="4471000" />
     </task>
     <task id="LOCAL-00011" summary="WIP - Mica en casa">
       <option name="closed" value="true" />
@@ -502,7 +445,119 @@
       <option name="project" value="LOCAL" />
       <updated>1795750724316</updated>
     </task>
-    <option name="localTasksCounter" value="46" />
+    <task id="LOCAL-00046" summary="WIP">
+      <option name="closed" value="true" />
+      <created>1795754596346</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1795754596346</updated>
+    </task>
+    <task id="LOCAL-00047" summary="WIP">
+      <option name="closed" value="true" />
+      <created>1795756869712</created>
+      <option name="number" value="00047" />
+      <option name="presentableId" value="LOCAL-00047" />
+      <option name="project" value="LOCAL" />
+      <updated>1795756869712</updated>
+    </task>
+    <task id="LOCAL-00048" summary="WIP">
+      <option name="closed" value="true" />
+      <created>1795757136978</created>
+      <option name="number" value="00048" />
+      <option name="presentableId" value="LOCAL-00048" />
+      <option name="project" value="LOCAL" />
+      <updated>1795757136978</updated>
+    </task>
+    <task id="LOCAL-00049" summary="WIP">
+      <option name="closed" value="true" />
+      <created>1796083308673</created>
+      <option name="number" value="00049" />
+      <option name="presentableId" value="LOCAL-00049" />
+      <option name="project" value="LOCAL" />
+      <updated>1796083308673</updated>
+    </task>
+    <task id="LOCAL-00050" summary="WIP">
+      <option name="closed" value="true" />
+      <created>1796083631416</created>
+      <option name="number" value="00050" />
+      <option name="presentableId" value="LOCAL-00050" />
+      <option name="project" value="LOCAL" />
+      <updated>1796083631417</updated>
+    </task>
+    <task id="LOCAL-00051" summary="WIP">
+      <option name="closed" value="true" />
+      <created>1796084599226</created>
+      <option name="number" value="00051" />
+      <option name="presentableId" value="LOCAL-00051" />
+      <option name="project" value="LOCAL" />
+      <updated>1796084599226</updated>
+    </task>
+    <task id="LOCAL-00052" summary="WIP">
+      <option name="closed" value="true" />
+      <created>1796086852876</created>
+      <option name="number" value="00052" />
+      <option name="presentableId" value="LOCAL-00052" />
+      <option name="project" value="LOCAL" />
+      <updated>1796086852876</updated>
+    </task>
+    <task id="LOCAL-00053" summary="WIP">
+      <option name="closed" value="true" />
+      <created>1796088560323</created>
+      <option name="number" value="00053" />
+      <option name="presentableId" value="LOCAL-00053" />
+      <option name="project" value="LOCAL" />
+      <updated>1796088560323</updated>
+    </task>
+    <task id="LOCAL-00054" summary="WIP">
+      <option name="closed" value="true" />
+      <created>1796089965953</created>
+      <option name="number" value="00054" />
+      <option name="presentableId" value="LOCAL-00054" />
+      <option name="project" value="LOCAL" />
+      <updated>1796089965953</updated>
+    </task>
+    <task id="LOCAL-00055" summary="WIP">
+      <option name="closed" value="true" />
+      <created>1796091233677</created>
+      <option name="number" value="00055" />
+      <option name="presentableId" value="LOCAL-00055" />
+      <option name="project" value="LOCAL" />
+      <updated>1796091233677</updated>
+    </task>
+    <task id="LOCAL-00056" summary="WIP">
+      <option name="closed" value="true" />
+      <created>1796091347432</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1796091347432</updated>
+    </task>
+    <task id="LOCAL-00057" summary="WIP">
+      <option name="closed" value="true" />
+      <created>1796138859190</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1796138859190</updated>
+    </task>
+    <task id="LOCAL-00058" summary="WIP">
+      <option name="closed" value="true" />
+      <created>1796339883413</created>
+      <option name="number" value="00058" />
+      <option name="presentableId" value="LOCAL-00058" />
+      <option name="project" value="LOCAL" />
+      <updated>1796339883413</updated>
+    </task>
+    <task id="LOCAL-00059" summary="WIP">
+      <option name="closed" value="true" />
+      <created>1796340228888</created>
+      <option name="number" value="00059" />
+      <option name="presentableId" value="LOCAL-00059" />
+      <option name="project" value="LOCAL" />
+      <updated>1796340228888</updated>
+    </task>
+    <option name="localTasksCounter" value="60" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -542,7 +597,7 @@
       <breakpoints>
         <line-breakpoint enabled="true" type="javascript">
           <url>file://$PROJECT_DIR$/js/index.js</url>
-          <line>434</line>
+          <line>273</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="javascript">
@@ -556,29 +611,39 @@
         </line-breakpoint>
         <line-breakpoint enabled="true" type="javascript">
           <url>file://$PROJECT_DIR$/js/index.js</url>
-          <line>341</line>
+          <line>243</line>
           <option name="timeStamp" value="4" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="javascript">
           <url>file://$PROJECT_DIR$/js/index.js</url>
-          <line>172</line>
+          <line>135</line>
           <option name="timeStamp" value="5" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="javascript">
           <url>file://$PROJECT_DIR$/js/index.js</url>
-          <line>278</line>
+          <line>208</line>
           <option name="timeStamp" value="6" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="javascript">
           <url>file://$PROJECT_DIR$/js/index.js</url>
-          <line>336</line>
+          <line>238</line>
           <option name="timeStamp" value="7" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="javascript">
           <url>file://$PROJECT_DIR$/js/index.js</url>
-          <line>240</line>
+          <line>271</line>
+          <option name="timeStamp" value="9" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/js/nuestroEquipo/testimoniosClientes.js</url>
+          <line>252</line>
+          <option name="timeStamp" value="11" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/js/index.js</url>
+          <line>79</line>
           <properties lambdaOrdinal="-1" />
-          <option name="timeStamp" value="8" />
+          <option name="timeStamp" value="12" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
