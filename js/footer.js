@@ -153,7 +153,6 @@ const footerStyles = `
 `;
 
 const SOCIAL_ICONS = {
-  facebook:  { icon: 'f',  label: 'Facebook'  },
   instagram: { icon: '📷', label: 'Instagram' },
   twitter:   { icon: '𝕏',  label: 'Twitter'   },
   linkedin:  { icon: 'in', label: 'LinkedIn'  },
