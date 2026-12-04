@@ -231,7 +231,7 @@ const Eventos = {
     <EventBanner
     ajuste-imagen="contain" posicion-imagen="right center"
      mensaje-whatsapp="Hola ¿Cómo estas? Estoy organizando un evento y quiero cotizar un presupuesto por sus servicios."
-     image-src="img/imagenes-banners/banner-eventos.svg" style="border-radius: 1.2rem;" />
+     image-src="img/eventos-banner.png" style="border-radius: 1.2rem;" />
        <experiencia-seccion
       titulo="Más que  limpieza, acompañamos grandes experiencias"
       texto="Contamos con amplia experiencia en eventos culturales, corporativos, exposiciones, desfiles y producciones especiales, brindando servicios de limpieza con altos estándares de calidad y supervisión permanente."
@@ -291,6 +291,18 @@ const Eventos = {
                   'titulo': 'IEB+ Argentina Open 2026',
                   'subtitulo': 'Buenos Aires Lawn Tennis Club'
                 },
+             {
+            'imagen': 'img/imagenes-eventos/vuelta-y-media/img (10).png',
+                'imagenes': ['img/imagenes-eventos/vuelta-y-media/img (11).png'],
+                 'titulo': 'Urbana Play,Vuelta y Media',
+                'subtitulo': 'Teatro Nacional'
+              },
+             {
+            'imagen': 'img/imagenes-eventos/museo-macba/img (18).png',
+                'imagenes': ['img/imagenes-eventos/museo-macba/img (19).png'],
+                 'titulo': 'Desfile Visual',
+                'subtitulo': 'Museo MACBA'
+              },
             {
                 'imagen': 'img/imagenes-eventos/buenos-aires-design/img (24).png',
                 'imagenes': [],
@@ -322,21 +334,6 @@ const Eventos = {
                  'titulo': 'Subasta Hogas Maria Luisa',
                 'subtitulo': 'Museo Lucy Mattos'
               },
-               {
-            'imagen': 'img/imagenes-eventos/museo-macba/img (18).png',
-                'imagenes': ['img/imagenes-eventos/museo-macba/img (19).png'],
-                 'titulo': 'Desfile Visual',
-                'subtitulo': 'Museo MACBA'
-              },
-             {
-            'imagen': 'img/imagenes-eventos/vuelta-y-media/img (10).png',
-                'imagenes': ['img/imagenes-eventos/vuelta-y-media/img (11).png'],
-                 'titulo': 'Urbana Play,Vuelta y Media',
-                'subtitulo': 'Teatro Nacional'
-              },
-
-
-                     
             ]"
       ></eventos-destacados>
       <EventTypes style="margin-top: 4%;"/>
